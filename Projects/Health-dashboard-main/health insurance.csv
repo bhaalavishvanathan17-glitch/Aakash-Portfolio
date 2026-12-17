@@ -1,0 +1,251 @@
+plan_id,state,county,rating_area,issuer_name,metal_level,age,tobacco_use,monthly_premium,deductible,out_of_pocket_max
+PLN1000,CA,Los Angeles,Rating Area 10,Kaiser Permanente,Silver,53,no,549.92,3680,5563
+PLN1001,CA,Orange,Rating Area 7,Blue Cross Blue Shield,Bronze,56,no,460.06,6643,13133
+PLN1002,NJ,Middlesex,Rating Area 2,Aetna,Silver,52,no,682.46,5059,9966
+PLN1003,FL,Orange,Rating Area 7,Molina Healthcare,Bronze,46,no,447.03,5999,9485
+PLN1004,NJ,Bergen,Rating Area 3,Molina Healthcare,Gold,44,no,788.41,1475,2552
+PLN1005,OH,Cuyahoga,Rating Area 8,Anthem,Gold,57,no,878.31,1215,1819
+PLN1006,TX,Travis,Rating Area 4,Centene,Bronze,50,no,451.42,5931,10352
+PLN1007,MI,Oakland,Rating Area 2,UnitedHealthcare,Silver,49,no,633.28,4326,8240
+PLN1008,NJ,Essex,Rating Area 2,UnitedHealthcare,Platinum,29,no,677.54,407,710
+PLN1009,PA,Allegheny,Rating Area 10,Cigna,Silver,64,no,654.91,4499,7458
+PLN1010,GA,Cobb,Rating Area 2,Oscar Health,Bronze,34,yes,521.03,7255,14122
+PLN1011,NY,New York,Rating Area 11,Anthem,Silver,18,yes,615.54,4827,6435
+PLN1012,MI,Kent,Rating Area 3,Humana,Bronze,53,no,451.79,5915,11355
+PLN1013,MA,Worcester,Rating Area 5,Cigna,Bronze,55,no,400.35,7219,11128
+PLN1014,FL,Broward,Rating Area 6,Cigna,Silver,57,no,693.86,4838,8791
+PLN1015,VA,Virginia Beach,Rating Area 11,Centene,Silver,29,yes,684.87,3657,6163
+PLN1016,FL,Hillsborough,Rating Area 2,Centene,Gold,63,no,884.11,1364,2273
+PLN1017,WA,Snohomish,Rating Area 10,Humana,Silver,29,no,388.19,4825,7948
+PLN1018,FL,Orange,Rating Area 6,Cigna,Bronze,43,no,363.4,6525,9185
+PLN1019,GA,Cobb,Rating Area 8,Molina Healthcare,Silver,51,no,529.23,4184,7487
+PLN1020,TN,Davidson,Rating Area 4,Cigna,Bronze,58,no,460.09,7503,14875
+PLN1021,WA,Pierce,Rating Area 7,UnitedHealthcare,Catastrophic,19,no,222.68,10230,18600
+PLN1022,TX,Travis,Rating Area 2,Centene,Bronze,25,no,363.29,7958,13626
+PLN1023,NJ,Middlesex,Rating Area 7,Centene,Silver,52,no,542.7,4610,7669
+PLN1024,NC,Guilford,Rating Area 9,Molina Healthcare,Bronze,53,no,400.42,7574,13564
+PLN1025,NJ,Middlesex,Rating Area 2,Blue Cross Blue Shield,Platinum,42,no,840.42,416,639
+PLN1026,NJ,Middlesex,Rating Area 9,Centene,Gold,48,no,788.28,1466,2384
+PLN1027,AZ,Maricopa,Rating Area 2,Centene,Bronze,42,no,422.54,7779,15212
+PLN1028,FL,Miami-Dade,Rating Area 10,Oscar Health,Gold,56,no,901.08,1683,2225
+PLN1029,CA,Los Angeles,Rating Area 7,Kaiser Permanente,Gold,49,no,733.9,1421,2058
+PLN1030,OH,Hamilton,Rating Area 3,Centene,Bronze,57,no,499.17,6145,9845
+PLN1031,OH,Franklin,Rating Area 2,Humana,Bronze,44,no,362.13,6048,10140
+PLN1032,GA,Cobb,Rating Area 6,UnitedHealthcare,Silver,21,no,416.23,4122,6549
+PLN1033,CA,Sacramento,Rating Area 4,Humana,Gold,31,no,615.92,1464,2060
+PLN1034,TN,Davidson,Rating Area 4,Oscar Health,Silver,28,no,462.96,4151,6715
+PLN1035,TN,Shelby,Rating Area 11,Blue Cross Blue Shield,Silver,62,no,653.87,3690,6433
+PLN1036,NY,New York,Rating Area 9,Oscar Health,Silver,57,no,598.01,4936,6885
+PLN1037,CA,Sacramento,Rating Area 6,Centene,Silver,24,no,373.89,4664,6115
+PLN1038,FL,Broward,Rating Area 6,UnitedHealthcare,Platinum,52,yes,1491,401,619
+PLN1039,CA,Sacramento,Rating Area 5,Oscar Health,Gold,45,no,793.59,1273,2125
+PLN1040,TX,Travis,Rating Area 9,Kaiser Permanente,Bronze,51,no,409.83,5892,10369
+PLN1041,MA,Worcester,Rating Area 2,Blue Cross Blue Shield,Bronze,45,yes,719.53,7747,12930
+PLN1042,NY,Queens,Rating Area 11,Cigna,Silver,53,no,640.47,5072,8157
+PLN1043,NJ,Essex,Rating Area 11,Humana,Silver,47,no,622.32,3655,7005
+PLN1044,VA,Virginia Beach,Rating Area 5,Molina Healthcare,Platinum,49,no,1025.33,491,969
+PLN1045,MA,Suffolk,Rating Area 10,Anthem,Platinum,40,no,882.28,473,655
+PLN1046,WA,Pierce,Rating Area 8,Aetna,Silver,31,no,414.99,4145,5455
+PLN1047,FL,Broward,Rating Area 3,Humana,Bronze,18,no,319.42,6711,12365
+PLN1048,VA,Virginia Beach,Rating Area 3,Kaiser Permanente,Gold,56,no,850.18,1342,1796
+PLN1049,NY,New York,Rating Area 4,Cigna,Bronze,49,no,512.01,7645,10944
+PLN1050,TX,Bexar,Rating Area 9,Blue Cross Blue Shield,Platinum,30,no,794.96,547,791
+PLN1051,NC,Wake,Rating Area 10,Aetna,Gold,50,no,834.71,1254,1940
+PLN1052,CA,San Diego,Rating Area 11,Kaiser Permanente,Gold,38,no,705.99,1255,2269
+PLN1053,MA,Middlesex,Rating Area 5,Blue Cross Blue Shield,Silver,51,no,643.86,4280,8020
+PLN1054,NC,Mecklenburg,Rating Area 9,UnitedHealthcare,Bronze,32,no,350.04,6013,9504
+PLN1055,NC,Mecklenburg,Rating Area 9,Kaiser Permanente,Gold,26,no,601.28,1298,2353
+PLN1056,MA,Suffolk,Rating Area 5,Blue Cross Blue Shield,Bronze,42,yes,623.16,6070,11626
+PLN1057,NJ,Essex,Rating Area 3,Oscar Health,Gold,55,yes,1109.88,1695,2747
+PLN1058,FL,Orange,Rating Area 10,UnitedHealthcare,Bronze,45,no,463.18,6493,9581
+PLN1059,MA,Worcester,Rating Area 4,Cigna,Silver,50,no,645.6,4623,6137
+PLN1060,NY,Kings,Rating Area 4,Blue Cross Blue Shield,Silver,45,no,497.26,4688,8266
+PLN1061,CA,Orange,Rating Area 6,Oscar Health,Gold,51,no,814.31,1312,1756
+PLN1062,OH,Hamilton,Rating Area 9,Oscar Health,Silver,60,no,693.45,4984,7366
+PLN1063,TX,Harris,Rating Area 4,Aetna,Bronze,38,yes,629.72,7380,14630
+PLN1064,PA,Montgomery,Rating Area 7,Molina Healthcare,Platinum,31,no,760.68,404,733
+PLN1065,NC,Guilford,Rating Area 4,Kaiser Permanente,Silver,32,no,538.36,4308,5938
+PLN1066,FL,Hillsborough,Rating Area 10,Anthem,Silver,18,no,323.22,4247,7400
+PLN1067,NC,Guilford,Rating Area 4,Kaiser Permanente,Bronze,57,no,550.55,5846,8264
+PLN1068,CA,Los Angeles,Rating Area 4,Cigna,Catastrophic,56,no,420.65,7238,13252
+PLN1069,FL,Miami-Dade,Rating Area 4,Aetna,Bronze,29,no,338.37,7252,11884
+PLN1070,VA,Fairfax,Rating Area 8,Kaiser Permanente,Silver,30,no,428.45,5053,7471
+PLN1071,NY,Kings,Rating Area 9,Kaiser Permanente,Silver,51,no,569.8,4411,7873
+PLN1072,WA,Pierce,Rating Area 4,Cigna,Gold,33,no,616.04,1221,1646
+PLN1073,NY,Kings,Rating Area 4,Kaiser Permanente,Bronze,35,no,332.05,6990,13277
+PLN1074,FL,Miami-Dade,Rating Area 6,Aetna,Silver,19,yes,555.75,3710,5251
+PLN1075,NJ,Middlesex,Rating Area 10,UnitedHealthcare,Silver,32,no,550.09,3910,7383
+PLN1076,NC,Mecklenburg,Rating Area 7,Centene,Gold,48,no,729.01,1709,2466
+PLN1077,PA,Allegheny,Rating Area 11,Blue Cross Blue Shield,Silver,55,no,715.57,5165,8232
+PLN1078,CA,Orange,Rating Area 3,Anthem,Silver,38,no,502.01,4511,6344
+PLN1079,AZ,Pima,Rating Area 10,Aetna,Bronze,55,no,432.33,5608,8378
+PLN1080,NC,Mecklenburg,Rating Area 11,Aetna,Catastrophic,51,no,410.11,8317,12350
+PLN1081,FL,Broward,Rating Area 8,Centene,Catastrophic,48,no,394.97,8485,11792
+PLN1082,NY,Queens,Rating Area 4,Humana,Bronze,64,no,452.2,6270,9978
+PLN1083,GA,Gwinnett,Rating Area 7,UnitedHealthcare,Bronze,60,no,416.42,5817,11067
+PLN1084,TX,Dallas,Rating Area 2,Molina Healthcare,Bronze,53,no,420.24,6753,9909
+PLN1085,TN,Shelby,Rating Area 2,UnitedHealthcare,Silver,43,no,461.84,5169,7685
+PLN1086,WA,Pierce,Rating Area 5,Cigna,Silver,30,no,407.84,4410,5869
+PLN1087,PA,Montgomery,Rating Area 3,Oscar Health,Bronze,22,no,312.45,7634,11389
+PLN1088,FL,Orange,Rating Area 10,Oscar Health,Silver,57,no,744.38,3737,6552
+PLN1089,VA,Virginia Beach,Rating Area 4,Humana,Bronze,28,no,384.94,7018,11138
+PLN1090,CA,Los Angeles,Rating Area 1,Cigna,Silver,38,no,456.17,4342,6960
+PLN1091,NC,Guilford,Rating Area 4,Oscar Health,Catastrophic,27,no,292.46,8475,13935
+PLN1092,NC,Guilford,Rating Area 8,Cigna,Silver,18,no,436.11,4689,9299
+PLN1093,CA,Orange,Rating Area 5,Centene,Bronze,21,yes,414.74,6245,9940
+PLN1094,GA,Fulton,Rating Area 3,Molina Healthcare,Bronze,59,yes,777.94,6890,11656
+PLN1095,TN,Davidson,Rating Area 1,Oscar Health,Bronze,36,yes,541.72,7329,11564
+PLN1096,AZ,Pinal,Rating Area 5,Humana,Silver,34,no,499.49,4484,8055
+PLN1097,PA,Allegheny,Rating Area 6,Kaiser Permanente,Bronze,40,no,347.39,5751,9115
+PLN1098,AZ,Pinal,Rating Area 2,Oscar Health,Silver,61,no,758.89,3960,6067
+PLN1099,AZ,Pima,Rating Area 6,Centene,Bronze,31,no,298.59,6570,9865
+PLN1100,MA,Suffolk,Rating Area 6,Cigna,Silver,26,no,436.47,5023,7834
+PLN1101,TX,Dallas,Rating Area 11,Humana,Bronze,49,yes,756.04,6336,11394
+PLN1102,NC,Mecklenburg,Rating Area 3,Kaiser Permanente,Silver,25,no,489.63,4788,8673
+PLN1103,OH,Hamilton,Rating Area 3,Humana,Platinum,57,no,1077.25,428,632
+PLN1104,TN,Knox,Rating Area 5,Blue Cross Blue Shield,Bronze,53,no,455.64,7551,13086
+PLN1105,VA,Loudoun,Rating Area 7,Cigna,Gold,25,no,515.38,1705,2708
+PLN1106,FL,Hillsborough,Rating Area 3,Molina Healthcare,Bronze,36,no,409.25,7390,11053
+PLN1107,AZ,Pima,Rating Area 2,Oscar Health,Catastrophic,55,no,421.34,9831,14563
+PLN1108,TX,Travis,Rating Area 1,Humana,Gold,22,no,576.53,1523,2879
+PLN1109,NC,Mecklenburg,Rating Area 11,Aetna,Silver,21,no,416.3,4544,8378
+PLN1110,GA,Cobb,Rating Area 9,Molina Healthcare,Bronze,31,no,376.43,6747,11782
+PLN1111,FL,Orange,Rating Area 1,Anthem,Catastrophic,50,no,326.7,9676,13732
+PLN1112,VA,Loudoun,Rating Area 2,Aetna,Silver,53,no,659.48,4584,5979
+PLN1113,TN,Davidson,Rating Area 3,Molina Healthcare,Silver,52,no,586.03,4830,9436
+PLN1114,AZ,Pima,Rating Area 8,UnitedHealthcare,Gold,63,no,707.58,1688,3253
+PLN1115,WA,Pierce,Rating Area 6,Molina Healthcare,Gold,27,no,607.42,1486,2739
+PLN1116,CA,Los Angeles,Rating Area 8,UnitedHealthcare,Gold,35,no,611.63,1432,2843
+PLN1117,PA,Allegheny,Rating Area 6,Cigna,Gold,32,no,564.39,1581,2164
+PLN1118,TX,Bexar,Rating Area 6,Centene,Gold,29,no,573.93,1285,2039
+PLN1119,NC,Mecklenburg,Rating Area 4,Blue Cross Blue Shield,Platinum,25,no,579.81,569,1065
+PLN1120,NY,New York,Rating Area 11,Blue Cross Blue Shield,Silver,34,no,513.66,5105,9426
+PLN1121,NY,Queens,Rating Area 3,Aetna,Bronze,43,no,432.62,7866,12646
+PLN1122,FL,Broward,Rating Area 5,Humana,Bronze,62,yes,848.78,7157,12763
+PLN1123,TX,Bexar,Rating Area 1,Centene,Gold,45,no,662.64,1301,2398
+PLN1124,PA,Montgomery,Rating Area 3,Blue Cross Blue Shield,Silver,59,no,696,5118,7881
+PLN1125,PA,Allegheny,Rating Area 9,Blue Cross Blue Shield,Platinum,35,no,728.19,492,921
+PLN1126,NC,Wake,Rating Area 9,Oscar Health,Silver,34,no,496.82,4941,7766
+PLN1127,FL,Hillsborough,Rating Area 1,Aetna,Silver,54,no,642.36,4252,6901
+PLN1128,WA,King,Rating Area 6,Aetna,Platinum,39,no,679.57,567,796
+PLN1129,OH,Cuyahoga,Rating Area 7,UnitedHealthcare,Bronze,40,no,457.36,5758,10770
+PLN1130,AZ,Maricopa,Rating Area 7,Blue Cross Blue Shield,Silver,39,no,469.15,4688,8034
+PLN1131,FL,Broward,Rating Area 9,Molina Healthcare,Bronze,53,no,455.39,5967,10199
+PLN1132,WA,Pierce,Rating Area 2,Anthem,Bronze,28,yes,552.31,6291,12235
+PLN1133,NY,Erie,Rating Area 9,UnitedHealthcare,Silver,21,no,351.05,3737,5465
+PLN1134,TX,Dallas,Rating Area 7,Molina Healthcare,Silver,23,no,478.18,4690,9197
+PLN1135,VA,Loudoun,Rating Area 11,Cigna,Gold,48,no,785.03,1281,2093
+PLN1136,FL,Broward,Rating Area 8,Kaiser Permanente,Silver,24,no,420.72,5051,9973
+PLN1137,NY,Kings,Rating Area 3,Kaiser Permanente,Silver,19,no,399.55,4093,6777
+PLN1138,PA,Philadelphia,Rating Area 3,Molina Healthcare,Bronze,58,yes,786.51,5952,8288
+PLN1139,NC,Wake,Rating Area 1,Centene,Bronze,36,no,343.92,7518,13103
+PLN1140,TN,Davidson,Rating Area 1,Oscar Health,Gold,25,no,496.05,1362,2359
+PLN1141,NC,Guilford,Rating Area 6,Oscar Health,Silver,39,no,483.14,3893,5492
+PLN1142,GA,Gwinnett,Rating Area 4,Oscar Health,Bronze,35,no,378.17,6639,9956
+PLN1143,NJ,Middlesex,Rating Area 9,Cigna,Silver,50,no,549.97,4925,8433
+PLN1144,TN,Davidson,Rating Area 3,Blue Cross Blue Shield,Bronze,50,no,384.13,7005,11423
+PLN1145,NJ,Bergen,Rating Area 3,Centene,Bronze,58,no,432.34,6396,9152
+PLN1146,MA,Suffolk,Rating Area 2,UnitedHealthcare,Bronze,26,no,279.76,6122,9725
+PLN1147,FL,Miami-Dade,Rating Area 7,UnitedHealthcare,Bronze,43,no,437.58,7639,12218
+PLN1148,VA,Virginia Beach,Rating Area 4,Cigna,Platinum,31,no,784.11,545,1004
+PLN1149,OH,Cuyahoga,Rating Area 2,Centene,Bronze,38,no,381.83,7540,13713
+PLN1150,OH,Cuyahoga,Rating Area 8,Anthem,Platinum,52,no,889.7,552,1050
+PLN1151,NJ,Middlesex,Rating Area 8,Kaiser Permanente,Bronze,31,no,384.48,7001,11010
+PLN1152,FL,Orange,Rating Area 7,Anthem,Silver,40,no,505.43,4965,7656
+PLN1153,NY,Kings,Rating Area 8,Kaiser Permanente,Silver,59,no,623.7,3805,7466
+PLN1154,GA,Fulton,Rating Area 5,Kaiser Permanente,Silver,63,no,565.21,3608,6506
+PLN1155,MA,Middlesex,Rating Area 1,Anthem,Bronze,53,no,447.17,6106,9936
+PLN1156,CA,San Diego,Rating Area 5,Centene,Gold,19,no,409.55,1672,3113
+PLN1157,CA,Orange,Rating Area 3,Centene,Silver,28,no,466.56,4084,5549
+PLN1158,TX,Dallas,Rating Area 6,Kaiser Permanente,Bronze,58,no,469.47,7959,12387
+PLN1159,NC,Guilford,Rating Area 2,Molina Healthcare,Gold,25,no,490.98,1312,1845
+PLN1160,PA,Allegheny,Rating Area 9,Kaiser Permanente,Silver,32,no,412.23,3755,6923
+PLN1161,NC,Wake,Rating Area 4,Molina Healthcare,Silver,62,no,568.36,5108,8122
+PLN1162,NC,Guilford,Rating Area 1,Aetna,Gold,56,no,695.85,1434,2709
+PLN1163,NJ,Essex,Rating Area 6,Oscar Health,Gold,40,yes,1104.33,1533,2583
+PLN1164,MI,Oakland,Rating Area 1,Aetna,Gold,41,no,677.97,1307,2050
+PLN1165,PA,Philadelphia,Rating Area 9,Cigna,Gold,61,no,842.75,1612,2685
+PLN1166,VA,Virginia Beach,Rating Area 5,Humana,Bronze,51,no,456.72,6747,13364
+PLN1167,MI,Oakland,Rating Area 6,Humana,Bronze,30,no,334.99,6502,10707
+PLN1168,AZ,Pima,Rating Area 2,Blue Cross Blue Shield,Bronze,57,no,511.65,6879,12744
+PLN1169,MI,Kent,Rating Area 7,Oscar Health,Bronze,21,no,276.92,7996,11542
+PLN1170,GA,Fulton,Rating Area 8,Humana,Bronze,58,no,489.22,6238,11227
+PLN1171,MI,Oakland,Rating Area 6,Blue Cross Blue Shield,Bronze,45,no,363.29,7811,13177
+PLN1172,NJ,Essex,Rating Area 10,Centene,Silver,31,yes,755.06,4737,9381
+PLN1173,MA,Suffolk,Rating Area 6,Kaiser Permanente,Bronze,54,no,488.18,7580,11136
+PLN1174,CA,Orange,Rating Area 10,Centene,Silver,43,no,496.81,4200,7317
+PLN1175,MA,Middlesex,Rating Area 4,Aetna,Catastrophic,37,no,324.31,8522,13548
+PLN1176,NC,Guilford,Rating Area 11,Anthem,Silver,60,no,569.02,5125,7983
+PLN1177,NY,Erie,Rating Area 6,Aetna,Gold,58,no,699.07,1622,2203
+PLN1178,FL,Orange,Rating Area 5,Oscar Health,Bronze,29,no,390.24,6340,11605
+PLN1179,VA,Virginia Beach,Rating Area 7,Humana,Silver,39,no,566.71,3897,6464
+PLN1180,TX,Dallas,Rating Area 2,Anthem,Silver,24,no,458.7,4147,7910
+PLN1181,TX,Travis,Rating Area 8,Humana,Gold,36,yes,839.78,1378,1832
+PLN1182,CA,Los Angeles,Rating Area 2,Cigna,Bronze,63,no,502.95,7432,14177
+PLN1183,GA,Fulton,Rating Area 6,Blue Cross Blue Shield,Gold,52,no,833.38,1541,2959
+PLN1184,CA,Sacramento,Rating Area 8,Kaiser Permanente,Bronze,63,no,432.67,6528,10433
+PLN1185,GA,Fulton,Rating Area 2,UnitedHealthcare,Bronze,28,no,333.4,7897,11554
+PLN1186,GA,Cobb,Rating Area 3,Anthem,Silver,49,no,546.72,4200,6826
+PLN1187,CA,Orange,Rating Area 10,Blue Cross Blue Shield,Platinum,19,no,657.53,473,675
+PLN1188,MA,Suffolk,Rating Area 8,Cigna,Bronze,21,no,305.41,7746,14488
+PLN1189,MI,Wayne,Rating Area 3,Blue Cross Blue Shield,Platinum,40,no,794.96,494,799
+PLN1190,TX,Dallas,Rating Area 10,Centene,Bronze,30,no,391.61,7172,11384
+PLN1191,CA,Los Angeles,Rating Area 3,Anthem,Gold,28,no,463.42,1505,2838
+PLN1192,TX,Dallas,Rating Area 4,Anthem,Bronze,52,no,526.36,7033,11408
+PLN1193,NJ,Middlesex,Rating Area 5,Oscar Health,Bronze,57,no,476.33,6862,11575
+PLN1194,VA,Virginia Beach,Rating Area 8,Centene,Bronze,59,no,535.35,6345,10372
+PLN1195,FL,Hillsborough,Rating Area 8,UnitedHealthcare,Silver,30,no,413.55,4027,5512
+PLN1196,PA,Allegheny,Rating Area 10,Humana,Bronze,24,no,323.97,6348,8313
+PLN1197,CA,Orange,Rating Area 5,Kaiser Permanente,Platinum,35,no,847.85,499,785
+PLN1198,WA,King,Rating Area 3,Humana,Silver,52,yes,831.3,4906,8574
+PLN1199,TN,Davidson,Rating Area 9,Molina Healthcare,Silver,40,no,482.06,3927,6321
+PLN1200,CA,San Diego,Rating Area 6,UnitedHealthcare,Bronze,57,no,504.93,7487,14248
+PLN1201,FL,Orange,Rating Area 4,Kaiser Permanente,Silver,21,yes,645.48,3641,5473
+PLN1202,OH,Cuyahoga,Rating Area 4,Blue Cross Blue Shield,Silver,47,no,604.81,4322,7459
+PLN1203,NC,Guilford,Rating Area 8,Kaiser Permanente,Silver,20,no,447.36,4542,6056
+PLN1204,NY,Kings,Rating Area 6,Blue Cross Blue Shield,Silver,24,no,374.11,3615,5898
+PLN1205,VA,Loudoun,Rating Area 4,Oscar Health,Silver,45,no,567.73,4932,8585
+PLN1206,PA,Philadelphia,Rating Area 1,Cigna,Gold,27,no,619.32,1481,2437
+PLN1207,OH,Hamilton,Rating Area 9,Centene,Bronze,52,no,499.35,7097,10050
+PLN1208,PA,Montgomery,Rating Area 11,Aetna,Catastrophic,29,no,283.25,10299,19063
+PLN1209,FL,Hillsborough,Rating Area 1,Aetna,Bronze,52,no,495.94,6826,10565
+PLN1210,FL,Orange,Rating Area 5,Molina Healthcare,Silver,57,no,678.98,4823,8849
+PLN1211,AZ,Pinal,Rating Area 9,Molina Healthcare,Bronze,54,yes,727.51,6745,9064
+PLN1212,GA,Gwinnett,Rating Area 1,Molina Healthcare,Silver,28,no,391.13,4509,7564
+PLN1213,NC,Wake,Rating Area 11,UnitedHealthcare,Silver,46,no,617.08,3632,6113
+PLN1214,WA,Snohomish,Rating Area 1,Cigna,Gold,61,yes,1219.93,1260,2002
+PLN1215,PA,Philadelphia,Rating Area 2,Kaiser Permanente,Silver,27,no,446.38,4438,6297
+PLN1216,TX,Bexar,Rating Area 3,Kaiser Permanente,Bronze,59,no,438.23,8008,11883
+PLN1217,GA,Cobb,Rating Area 2,Humana,Bronze,43,yes,699.4,7190,10957
+PLN1218,MI,Wayne,Rating Area 10,Aetna,Bronze,27,no,281.84,6184,9335
+PLN1219,NC,Guilford,Rating Area 5,UnitedHealthcare,Bronze,52,no,404.14,6626,13233
+PLN1220,GA,Fulton,Rating Area 11,Molina Healthcare,Silver,19,no,456.93,4004,5218
+PLN1221,FL,Broward,Rating Area 6,Centene,Catastrophic,48,no,397.9,8174,12919
+PLN1222,TN,Knox,Rating Area 6,Kaiser Permanente,Bronze,62,yes,889.21,6877,11361
+PLN1223,MI,Oakland,Rating Area 7,Centene,Silver,30,no,395.85,4094,5815
+PLN1224,PA,Montgomery,Rating Area 8,Molina Healthcare,Silver,35,no,429.34,4409,6147
+PLN1225,NC,Mecklenburg,Rating Area 10,Anthem,Platinum,32,no,828.36,420,774
+PLN1226,PA,Montgomery,Rating Area 10,Aetna,Silver,53,no,603.82,4911,8669
+PLN1227,PA,Montgomery,Rating Area 9,Molina Healthcare,Bronze,41,no,444.16,7281,11048
+PLN1228,CA,Sacramento,Rating Area 6,Humana,Silver,49,no,549.38,3700,7291
+PLN1229,GA,Fulton,Rating Area 4,Aetna,Bronze,44,no,413.26,6519,11581
+PLN1230,CA,Orange,Rating Area 7,Cigna,Silver,29,no,423.64,3908,5891
+PLN1231,CA,Los Angeles,Rating Area 9,Cigna,Silver,50,yes,992.57,4637,8464
+PLN1232,NC,Guilford,Rating Area 4,Humana,Bronze,40,no,337.6,7586,10564
+PLN1233,NC,Guilford,Rating Area 5,Molina Healthcare,Silver,45,no,610.72,4281,6216
+PLN1234,OH,Hamilton,Rating Area 5,Molina Healthcare,Bronze,54,no,400.72,5929,11695
+PLN1235,OH,Hamilton,Rating Area 2,Anthem,Catastrophic,59,no,321.9,9815,16628
+PLN1236,CA,Los Angeles,Rating Area 5,Cigna,Catastrophic,19,yes,294.98,9969,14665
+PLN1237,TN,Knox,Rating Area 8,Centene,Bronze,38,no,380.94,7254,13939
+PLN1238,CA,Orange,Rating Area 6,Humana,Silver,29,no,454.07,4355,7948
+PLN1239,NY,Erie,Rating Area 1,Blue Cross Blue Shield,Bronze,31,no,392.15,7158,11513
+PLN1240,WA,Snohomish,Rating Area 4,Cigna,Gold,41,yes,936.4,1355,1885
+PLN1241,FL,Hillsborough,Rating Area 5,Aetna,Gold,46,no,696.98,1548,2315
+PLN1242,TX,Travis,Rating Area 4,Humana,Bronze,32,no,384.56,5647,11048
+PLN1243,NY,Erie,Rating Area 7,Cigna,Bronze,54,no,460.56,7998,14874
+PLN1244,MI,Kent,Rating Area 2,Kaiser Permanente,Bronze,24,no,311.3,7370,12634
+PLN1245,PA,Montgomery,Rating Area 1,Molina Healthcare,Gold,58,no,893.63,1370,1939
+PLN1246,TX,Harris,Rating Area 3,Anthem,Silver,29,no,422.53,4612,6852
+PLN1247,NY,Kings,Rating Area 7,UnitedHealthcare,Silver,50,no,650.36,3906,6411
+PLN1248,FL,Miami-Dade,Rating Area 5,Kaiser Permanente,Silver,24,yes,652.56,4597,6684
+PLN1249,WA,King,Rating Area 8,Aetna,Silver,61,no,756.94,4073,6203
