@@ -240,8 +240,39 @@
     }
   });
 
+  function setupMobileNav() {
+    const toggle = document.getElementById("mobile-nav-toggle");
+    const drawer = document.getElementById("mobile-nav-drawer");
+    if (!toggle || !drawer) return;
+
+    function setOpen(isOpen) {
+      drawer.classList.toggle("is-open", isOpen);
+      drawer.setAttribute("aria-hidden", String(!isOpen));
+      toggle.setAttribute("aria-expanded", String(isOpen));
+      toggle.classList.toggle("is-open", isOpen);
+    }
+
+    toggle.addEventListener("click", () => {
+      setOpen(!drawer.classList.contains("is-open"));
+    });
+
+    drawer.querySelectorAll("a").forEach((link) => {
+      link.addEventListener("click", () => setOpen(false));
+    });
+
+    document.querySelectorAll(".resume-thumb-card[data-open-resume]").forEach((card) => {
+      card.addEventListener("keydown", (e) => {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          card.click();
+        }
+      });
+    });
+  }
+
   resizeCanvas();
   startAmbient();
   setupReveals();
   setupContactForm();
+  setupMobileNav();
 })();

@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Portfolio — Scroll Animation</title>
+  <title>Aakash S — Data Analyst Portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
@@ -44,13 +44,38 @@
         <nav class="nav-links" aria-label="Primary Navigation">
           <a href="#home">Home</a>
           <a href="#projects">Projects</a>
+          <a href="#playground">Data Playground</a>
           <a href="#skills">Skills</a>
-          <a href="#about">About Me</a>
+          <a href="#journey">Journey</a>
+          <a href="#github">GitHub</a>
           <a href="#contact">Contact</a>
         </nav>
 
-        <a href="#contact" class="btn btn-outline btn-sm">Contact Me</a>
+        <div class="header-actions">
+          <a href="#contact" class="btn btn-outline btn-sm header-cta">Contact Me</a>
+          <button
+            type="button"
+            id="mobile-nav-toggle"
+            class="mobile-nav-toggle"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-nav-drawer"
+          >
+            <span></span><span></span><span></span>
+          </button>
+        </div>
       </div>
+
+      <nav id="mobile-nav-drawer" class="mobile-nav-drawer" aria-label="Mobile Navigation" aria-hidden="true">
+        <a href="#home">Home</a>
+        <a href="#projects">Projects</a>
+        <a href="#playground">Data Playground</a>
+        <a href="#skills">Skills</a>
+        <a href="#journey">Journey</a>
+        <a href="#github">GitHub</a>
+        <a href="#resume">Resume</a>
+        <a href="#contact">Contact</a>
+      </nav>
     </header>
 
     <main>
@@ -62,7 +87,7 @@
               <span class="hero-greeting">Hi, I'm</span>
               <span class="hero-name">Aakash S</span>
             </h1>
-            <p class="hero-subtitle">Web Developer | Designer | Content Creator</p>
+            <p class="hero-subtitle">Data Analyst | Power BI &amp; Tableau | Python &amp; SQL</p>
             <div class="hero-actions">
               <a href="#projects" class="btn btn-primary">
                 View My Projects
@@ -78,7 +103,7 @@
               <div class="portrait-frame">
                 <img
                   src="Neon%20Orange%20Courtroom%20Portrait.png"
-                  alt="Portrait"
+                  alt="Aakash S Portrait"
                 />
               </div>
             </div>
@@ -94,8 +119,8 @@
             <div class="about-top-grid">
               <div class="about-left">
                 <h2 class="section-heading left-align">
-                  Designing with Empathy<br />
-                  Building with Purpose
+                  Turning Raw Data<br />
+                  Into Actionable Insights
                 </h2>
 
                 <div class="stats-grid">
@@ -107,8 +132,8 @@
                         <path d="M3 12h18" />
                       </svg>
                     </div>
-                    <div class="stat-value">5+</div>
-                    <div class="stat-label">Years Experience</div>
+                    <div class="stat-value">2</div>
+                    <div class="stat-label">Analytics Internships</div>
                   </div>
 
                   <div class="stat-card">
@@ -118,7 +143,7 @@
                         <path d="M8 10h8M8 14h5" />
                       </svg>
                     </div>
-                    <div class="stat-value">30+</div>
+                    <div class="stat-value">3+</div>
                     <div class="stat-label">Projects Completed</div>
                   </div>
 
@@ -130,17 +155,18 @@
                         <path d="M12 15v4M8 20h8" />
                       </svg>
                     </div>
-                    <div class="stat-value">15+</div>
-                    <div class="stat-label">Happy Clients</div>
+                    <div class="stat-value">8.1</div>
+                    <div class="stat-label">B.Tech CGPA</div>
                   </div>
                 </div>
               </div>
 
               <div class="about-right">
                 <p class="about-copy">
-                  I'm a digital product designer with 5+ years of experience turning complex
-                  problems into simple, intuitive and engaging experiences. I believe in
-                  user-centered design, clean aesthetics and thoughtful details.
+                  I'm a Data Analyst pursuing B.Tech in Artificial Intelligence and Data Science,
+                  focused on building effective dashboards, reports, and business intelligence
+                  solutions using Power BI, Tableau, Python, SQL, and MS Excel for better
+                  monitoring, analysis, and decision-making.
                 </p>
               </div>
             </div>
@@ -159,7 +185,7 @@
       <section id="skills" class="section-block">
         <div class="container">
           <div class="section-header reveal">
-            <span class="eyebrow">SERVICES</span>
+            <span class="eyebrow">TECHNICAL SKILLS</span>
             <h2 class="section-heading">My Specialties</h2>
           </div>
 
@@ -170,8 +196,8 @@
                   <path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 5l-3 14" stroke-linecap="round" stroke-linejoin="round" />
                 </svg>
               </div>
-              <h3>UI/UX Design</h3>
-              <p>Creating clean, intuitive UI/UX designs that improve usability and enhance user engagement.</p>
+              <h3>Python &amp; Data Analysis</h3>
+              <p>Analyzing structured datasets using Python (Pandas, NumPy, Matplotlib) and foundational Java.</p>
             </article>
 
             <article class="glass-card specialty-card reveal">
@@ -181,8 +207,8 @@
                   <path d="M11 18h2" stroke-linecap="round" />
                 </svg>
               </div>
-              <h3>Mobile App Design</h3>
-              <p>Designing seamless, user-friendly mobile apps that deliver engaging and intuitive experiences.</p>
+              <h3>Data Cleaning &amp; Prep</h3>
+              <p>Handling missing values (isnull, fillna, dropna), deduplication, type casting, and np.where transformations.</p>
             </article>
 
             <article class="glass-card specialty-card reveal">
@@ -192,8 +218,8 @@
                   <path d="M8 20h8M12 16v4" stroke-linecap="round" />
                 </svg>
               </div>
-              <h3>Website Design</h3>
-              <p>Creating clean, responsive websites that offer intuitive navigation and enhance user experience.</p>
+              <h3>BI &amp; Visualization</h3>
+              <p>Designing interactive dashboards and executive reports using Power BI, Tableau, and Matplotlib.</p>
             </article>
 
             <article class="glass-card specialty-card reveal">
@@ -202,8 +228,8 @@
                   <path d="M8 5c-2 0-2 2-2 4s-2 3-2 3 2 1 2 3 0 4 2 4M16 5c2 0 2 2 2 4s2 3 2 3-2 1-2 3 0 4-2 4" stroke-linecap="round" stroke-linejoin="round" />
                 </svg>
               </div>
-              <h3>Web Development</h3>
-              <p>Building fast, reliable websites with clean code that deliver smooth, user-friendly experiences.</p>
+              <h3>SQL &amp; Databases</h3>
+              <p>Writing MySQL queries, joins, aggregations, and subqueries to extract and summarize relational data.</p>
             </article>
 
             <article class="glass-card specialty-card reveal">
@@ -212,8 +238,8 @@
                   <path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.7.5 1.2 1.3 1.3 2.1h4.4c.1-.8.6-1.6 1.3-2.1A6 6 0 0 0 12 3Z" stroke-linecap="round" stroke-linejoin="round" />
                 </svg>
               </div>
-              <h3>Brand Strategy</h3>
-              <p>Developing clear brand strategies that connect with audiences and drive lasting business growth.</p>
+              <h3>MS Excel &amp; Reporting</h3>
+              <p>Building automated workbooks with VLOOKUP, Pivot Tables, and charts for clear business insights.</p>
             </article>
 
             <article class="glass-card specialty-card reveal">
@@ -224,9 +250,38 @@
                   <path d="m13.5 13.5 2.5 2.5" stroke-linecap="round" />
                 </svg>
               </div>
-              <h3>SEO &amp; Marketing</h3>
-              <p>Optimizing online presence to boost visibility, attract customers, and grow your business effectively.</p>
+              <h3>Git &amp; Problem Solving</h3>
+              <p>Version control with Git &amp; GitHub paired with critical thinking and data-driven collaboration.</p>
             </article>
+          </div>
+
+          <!-- Feature 07: Interactive Skills Radar -->
+          <div class="glass-panel skills-radar-panel reveal">
+            <div class="radar-header">
+              <div>
+                <span class="eyebrow">SKILLS RADAR</span>
+                <h3 class="section-heading left-align">Technical Skills &amp; Expertise</h3>
+              </div>
+              <span class="self-assessed-badge">Self-Assessed Skill Levels</span>
+            </div>
+
+            <div class="radar-layout">
+              <div class="radar-canvas-box">
+                <canvas id="skills-radar-canvas" aria-label="Technical Skills Radar Chart"></canvas>
+              </div>
+
+              <div class="radar-info-col">
+                <div id="radar-category-pills" class="radar-pills" role="group" aria-label="Skill Categories"></div>
+
+                <div class="radar-detail-card">
+                  <span id="radar-detail-group" class="eyebrow">Programming &amp; Scripting</span>
+                  <h4 id="radar-detail-title">Python</h4>
+                  <p id="radar-detail-desc">Data loading, transformation, numerical operations, and analytical scripting.</p>
+                  <div id="radar-detail-level" class="radar-level-note">Self-assessed level: 85/100</div>
+                  <div id="radar-detail-tools" class="tech-chips"></div>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </section>
@@ -240,24 +295,17 @@
 
           <div class="projects-grid">
             <article class="glass-card project-card reveal">
-              <div class="project-preview preview-responsive">
-                <div class="mock-window">
-                  <div class="mock-topbar"><span></span><span></span><span></span></div>
-                  <div class="mock-body">
-                    <div class="mock-hero-bar"></div>
-                    <div class="mock-cols">
-                      <div class="mock-box"></div>
-                      <div class="mock-box accent"></div>
-                      <div class="mock-box"></div>
-                    </div>
-                  </div>
-                </div>
+              <div class="project-preview">
+                <img
+                  src="Projects/Drill-Analysis-dashboard-main/drill-analysis.png"
+                  alt="Drill Throw Analysis Power BI Dashboard"
+                />
               </div>
-              <h3>Responsive Website</h3>
-              <p>A fully responsive website created using HTML, CSS, and JavaScript.</p>
+              <h3>Drill Throw Analysis Dashboard</h3>
+              <p>Interactive Power BI dashboard monitoring manufacturing quality, rejection rates, machine failures, downtime, and energy usage.</p>
               <div class="project-actions">
-                <a href="#contact" class="btn btn-primary btn-xs">View Project</a>
-                <a href="https://github.com" target="_blank" rel="noreferrer" class="btn btn-dark btn-xs">
+                <a href="Projects/Drill-Analysis-dashboard-main/drill-analysis.png" target="_blank" rel="noreferrer" class="btn btn-primary btn-xs">View Project</a>
+                <a href="https://github.com/Akaashviz/Drill-Analysis-dashboard" target="_blank" rel="noreferrer" class="btn btn-dark btn-xs">
                   <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                     <path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.18-3.37-1.18-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.35 1.09 2.92.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.56 9.56 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.85-2.34 4.7-4.57 4.95.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2Z" />
                   </svg>
@@ -267,25 +315,17 @@
             </article>
 
             <article class="glass-card project-card reveal">
-              <div class="project-preview preview-food">
-                <div class="mock-window">
-                  <div class="mock-topbar"><span></span><span></span><span></span></div>
-                  <div class="mock-body">
-                    <div class="mock-split">
-                      <div class="mock-card-tall"></div>
-                      <div class="mock-stack">
-                        <div class="mock-tile"></div>
-                        <div class="mock-tile accent"></div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
+              <div class="project-preview">
+                <img
+                  src="Projects/Fifa-dashboard-main/fifa%20dashboard.png"
+                  alt="FIFA 2022 World Cup Power BI Dashboard"
+                />
               </div>
-              <h3>Food Delivery App</h3>
-              <p>A food delivery app built with React and Firebase.</p>
+              <h3>FIFA 2022 Dashboard</h3>
+              <p>Interactive Power BI dashboard exploring FIFA 2022 World Cup team stats, wins, goals, points, and per-country drill-downs.</p>
               <div class="project-actions">
-                <a href="#contact" class="btn btn-primary btn-xs">View Project</a>
-                <a href="https://github.com" target="_blank" rel="noreferrer" class="btn btn-dark btn-xs">
+                <a href="Projects/Fifa-dashboard-main/fifa%20dashboard.png" target="_blank" rel="noreferrer" class="btn btn-primary btn-xs">View Project</a>
+                <a href="https://github.com/Akaashviz/Fifa-dashboard" target="_blank" rel="noreferrer" class="btn btn-dark btn-xs">
                   <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                     <path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.18-3.37-1.18-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.35 1.09 2.92.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.56 9.56 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.85-2.34 4.7-4.57 4.95.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2Z" />
                   </svg>
@@ -295,26 +335,18 @@
             </article>
 
             <article class="glass-card project-card reveal">
-              <div class="project-preview preview-portfolio">
-                <div class="mock-window">
-                  <div class="mock-topbar"><span></span><span></span><span></span></div>
-                  <div class="mock-body">
-                    <div class="mock-ring-row">
-                      <div class="mock-circle"></div>
-                      <div class="mock-lines">
-                        <span></span>
-                        <span></span>
-                      </div>
-                    </div>
-                    <div class="mock-hero-bar accent"></div>
-                  </div>
-                </div>
+              <div class="project-preview">
+                <img
+                  src="Projects/Health-dashboard-main/health.png"
+                  alt="Health Insurance Power BI Dashboard"
+                  loading="lazy"
+                />
               </div>
-              <h3>Portfolio Website</h3>
-              <p>This portfolio website built using HTML, CSS, and JavaScript to showcase my work.</p>
+              <h3>Health Insurance Dashboard</h3>
+              <p>Interactive Power BI dashboard analyzing health plan premiums, deductibles, out-of-pocket maximums, and rating areas by state.</p>
               <div class="project-actions">
-                <a href="#home" class="btn btn-primary btn-xs">View Project</a>
-                <a href="https://github.com" target="_blank" rel="noreferrer" class="btn btn-dark btn-xs">
+                <a href="Projects/Health-dashboard-main/health.png" target="_blank" rel="noreferrer" class="btn btn-primary btn-xs">View Project</a>
+                <a href="https://github.com/Akaashviz/Health-dashboard" target="_blank" rel="noreferrer" class="btn btn-dark btn-xs">
                   <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                     <path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.18-3.37-1.18-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.35 1.09 2.92.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.56 9.56 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.85-2.34 4.7-4.57 4.95.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2Z" />
                   </svg>
@@ -326,57 +358,225 @@
         </div>
       </section>
 
-      <!-- Education & Certifications Section -->
-      <section class="section-block">
+      <!-- Feature 01: Interactive Data Playground -->
+      <section id="playground" class="section-block">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="eyebrow">INTERACTIVE ANALYTICS</span>
+            <h2 class="section-heading">Explore <span class="accent-text">Data Playground</span></h2>
+          </div>
+
+          <div id="data-playground" class="glass-panel playground-panel reveal">
+            <div class="pg-toolbar">
+              <div class="pg-project-picker">
+                <label for="pg-project-select">Select Dataset / Project</label>
+                <select id="pg-project-select">
+                  <option value="fifa">FIFA 2022 Analytics (Actual CSV)</option>
+                  <option value="health">Health Insurance Analytics (Actual CSV)</option>
+                  <option value="drill">Manufacturing / Drill Throw Analysis (Sample Demo)</option>
+                </select>
+              </div>
+
+              <div class="pg-toolbar-right">
+                <span id="pg-source-badge" class="pg-source-badge">Loading dataset...</span>
+                <button type="button" id="pg-reset-btn" class="btn btn-outline btn-xs">Reset Filters</button>
+              </div>
+            </div>
+
+            <div id="pg-filters" class="pg-filters"></div>
+
+            <div id="pg-kpis" class="pg-kpis"></div>
+
+            <div class="pg-charts-grid">
+              <article class="glass-card pg-chart-card">
+                <div class="pg-chart-head">
+                  <h3 id="pg-title-1">Chart 1</h3>
+                  <button type="button" class="pg-expand-btn" data-expand-chart="0" aria-label="View Chart 1 fullscreen" title="Full-screen view">&#x26F6;</button>
+                </div>
+                <div class="pg-canvas-wrap">
+                  <canvas id="pg-chart-1"></canvas>
+                </div>
+                <p id="pg-desc-1" class="pg-chart-desc"></p>
+              </article>
+
+              <article class="glass-card pg-chart-card">
+                <div class="pg-chart-head">
+                  <h3 id="pg-title-2">Chart 2</h3>
+                  <button type="button" class="pg-expand-btn" data-expand-chart="1" aria-label="View Chart 2 fullscreen" title="Full-screen view">&#x26F6;</button>
+                </div>
+                <div class="pg-canvas-wrap">
+                  <canvas id="pg-chart-2"></canvas>
+                </div>
+                <p id="pg-desc-2" class="pg-chart-desc"></p>
+              </article>
+
+              <article class="glass-card pg-chart-card pg-chart-wide">
+                <div class="pg-chart-head">
+                  <h3 id="pg-title-3">Chart 3</h3>
+                  <button type="button" class="pg-expand-btn" data-expand-chart="2" aria-label="View Chart 3 fullscreen" title="Full-screen view">&#x26F6;</button>
+                </div>
+                <div class="pg-canvas-wrap">
+                  <canvas id="pg-chart-3"></canvas>
+                </div>
+                <p id="pg-desc-3" class="pg-chart-desc"></p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Feature 06: Interactive Career Timeline inside Education & Certifications Section -->
+      <section id="journey" class="section-block">
         <div class="container">
           <div class="glass-panel education-panel reveal">
             <div class="education-left">
-              <span class="eyebrow">EDUCATION</span>
-              <h2 class="section-heading left-align">Education &amp; Certifications</h2>
-              <p class="education-sub">My Academic Journey</p>
+              <span class="eyebrow">EDUCATION &amp; CERTIFICATIONS</span>
+              <h2 class="section-heading left-align">My Journey So Far</h2>
+              <p class="education-sub">Click any milestone below to inspect details, tools, and certificates.</p>
 
-              <ul class="timeline">
-                <li>
-                  <span class="timeline-dot" aria-hidden="true"></span>
-                  <div>
-                    <h3>B.Tech – Artificial Intelligence and Data Science</h3>
-                    <p>Dhanalakshmi Srinivasan Engineering College, Perambalur</p>
-                  </div>
-                </li>
-                <li>
-                  <span class="timeline-dot" aria-hidden="true"></span>
-                  <div>
-                    <h3>Certifications &amp; Trainings</h3>
-                    <p>AI, ML, Web Development, and more...</p>
-                  </div>
-                </li>
-                <li>
-                  <span class="timeline-dot" aria-hidden="true"></span>
-                  <div>
-                    <h3>Achievements</h3>
-                    <p>Academic Excellence &amp; Projects</p>
-                  </div>
-                </li>
-              </ul>
+              <div id="career-timeline-track" class="jt-track">
+                <div id="career-timeline-progress" class="jt-progress-line" aria-hidden="true"></div>
+                <ul id="career-timeline-list" class="jt-list"></ul>
+              </div>
             </div>
 
-            <div class="education-right" aria-hidden="true">
+            <div class="education-right">
               <div class="cert-stage">
-                <div class="cert-card cert-left">
-                  <div class="cert-title">Certificate</div>
+                <button type="button" class="cert-card cert-left cert-btn" data-preview-cert="nextgen-intern" aria-label="Preview NextGen Solution Certificate">
+                  <div class="cert-title">NextGen Solution</div>
                   <div class="cert-lines"><span></span><span></span><span></span></div>
                   <div class="cert-seal"></div>
-                </div>
-                <div class="cert-card cert-center">
-                  <div class="cert-title">Certificate</div>
+                </button>
+                <button type="button" class="cert-card cert-center cert-btn" data-preview-cert="btech" aria-label="Preview B.Tech Academic Record">
+                  <div class="cert-title">B.Tech AI &amp; DS</div>
                   <div class="cert-lines"><span></span><span></span><span></span></div>
                   <div class="cert-seal"></div>
-                </div>
-                <div class="cert-card cert-right">
-                  <div class="cert-title">Certificate</div>
+                </button>
+                <button type="button" class="cert-card cert-right cert-btn" data-preview-cert="dvein-intern" aria-label="Preview Dvein Innovation Certificate">
+                  <div class="cert-title">Dvein Innovation</div>
                   <div class="cert-lines"><span></span><span></span><span></span></div>
                   <div class="cert-seal"></div>
+                </button>
+              </div>
+              <p class="cert-hint">Click any certificate card above to preview credentials</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Feature 04: Live GitHub Integration -->
+      <section id="github" class="section-block">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="eyebrow">OPEN SOURCE &amp; CODE</span>
+            <h2 class="section-heading">Live <span class="accent-text">GitHub Repositories</span></h2>
+          </div>
+
+          <div class="glass-panel github-panel reveal">
+            <div class="gh-toolbar">
+              <div class="gh-accounts" role="group" aria-label="GitHub Account Selector">
+                <button type="button" class="gh-account-btn is-active" data-gh-user="Akaashviz">@Akaashviz</button>
+              </div>
+              <div class="gh-actions">
+                <button type="button" id="github-refresh-btn" class="btn btn-outline btn-xs">Refresh</button>
+                <a id="github-profile-btn" href="https://github.com/Akaashviz?tab=repositories" target="_blank" rel="noreferrer" class="btn btn-primary btn-xs">Open @Akaashviz Profile</a>
+              </div>
+            </div>
+
+            <p id="github-status" class="gh-status">Loading public repositories...</p>
+            <div id="github-repos-grid" class="gh-grid"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Feature 03: Interactive Developer Terminal 
+      <section id="terminal" class="section-block">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="eyebrow">COMMAND-LINE INTERFACE</span>
+            <h2 class="section-heading">Developer <span class="accent-text">Terminal</span></h2>
+          </div>
+
+          <div class="terminal-window reveal">
+            <div class="terminal-topbar">
+              <div class="term-dots" aria-hidden="true">
+                <span class="dot-red"></span>
+                <span class="dot-amber"></span>
+                <span class="dot-green"></span>
+              </div>
+              <span class="term-title">aakash@analytics-portfolio: ~</span>
+            </div>
+
+            <div id="terminal-output" class="terminal-output" aria-live="polite"></div>
+
+            <form id="terminal-form" class="terminal-input-row">
+              <label for="terminal-input" class="term-prompt">aakash@portfolio:~$</label>
+              <input
+                id="terminal-input"
+                type="text"
+                autocomplete="off"
+                spellcheck="false"
+                placeholder="Type a command (e.g. help, skills, projects)..."
+              />
+              <span class="term-cursor" aria-hidden="true"></span>
+            </form>
+
+            <div class="terminal-suggestions" aria-label="Suggested terminal commands">
+              <span>Try:</span>
+              <button type="button" data-term-cmd="help">help</button>
+              <button type="button" data-term-cmd="about">about</button>
+              <button type="button" data-term-cmd="skills">skills</button>
+              <button type="button" data-term-cmd="projects">projects</button>
+              <button type="button" data-term-cmd="internships">internships</button>
+              <button type="button" data-term-cmd="resume">resume</button>
+              <button type="button" data-term-cmd="clear">clear</button>
+            </div>
+          </div>
+        </div>
+      </section>
+      -->
+      <!-- Feature 05: Smart Resume Center -->
+      <section id="resume" class="section-block">
+        <div class="container">
+          <div class="glass-panel resume-panel reveal">
+            <div class="resume-preview-col">
+              <div class="resume-thumb-card" data-open-resume role="button" tabindex="0" aria-label="Preview Aakash S Resume PDF">
+                <div class="resume-thumb-header">
+                  <span class="eyebrow">OFFICIAL CV PDF</span>
+                  <strong>AAKASH S</strong>
+                  <span>DATA ANALYST</span>
                 </div>
+                <div class="resume-thumb-body">
+                  <div><b>Education:</b> B.Tech AI &amp; DS (8.1 CGPA) • Diploma (87%)</div>
+                  <div><b>Skills:</b> Power BI, Tableau, Python, MySQL, MS Excel</div>
+                  <div><b>Internships:</b> NextGen Solution • Dvein Innovation Pvt Ltd</div>
+                  <div><b>Location:</b> Karaikal, Puducherry</div>
+                </div>
+                <span class="resume-thumb-overlay">Click to Preview Full PDF</span>
+              </div>
+            </div>
+
+            <div class="resume-info-col">
+              <span class="eyebrow">SMART RESUME CENTER</span>
+              <h2 class="section-heading left-align">View, Download &amp; Print Resume</h2>
+              <p class="resume-copy">
+                Access the original verified CV PDF for Aakash S (<code class="inline-code">AAKASH_S_Profile (2).pdf</code>)
+                including education scores, technical stack, internship experience, and project summaries.
+              </p>
+
+              <div class="resume-actions">
+                <button type="button" class="btn btn-primary btn-sm" data-open-resume>
+                  View Resume
+                  <span class="btn-arrow" aria-hidden="true">&#8599;</span>
+                </button>
+                <a href="AAKASH_S_Profile%20(2).pdf" download="AAKASH_S_Resume.pdf" class="btn btn-outline btn-sm">
+                  Download PDF
+                </a>
+                <button type="button" class="btn btn-outline btn-sm" data-print-resume>
+                  Print Resume
+                </button>
+                <a href="#contact" class="btn btn-dark btn-sm">Contact</a>
+                <a href="https://www.linkedin.com" target="_blank" rel="noreferrer" class="btn btn-dark btn-sm">LinkedIn</a>
               </div>
             </div>
           </div>
@@ -389,8 +589,8 @@
           <div class="glass-panel cta-panel reveal">
             <div class="cta-portrait">
               <img
-                src="Neon%20Orange%20Courtroom%20Portrait.png"
-                alt="Available for Web Development and AI Projects"
+                src="aakash-cv-portrait.png"
+                alt="Aakash S — Data Analyst"
               />
             </div>
 
@@ -398,11 +598,12 @@
               <span class="eyebrow">LET'S WORK TOGETHER</span>
               <h2 class="cta-heading">
                 I AM AVAILABLE FOR<br />
-                <span class="accent-text">WEB DEVELOPMENT &amp; AI PROJECTS</span>
+                <span class="accent-text">DATA ANALYTICS &amp; BI PROJECTS</span>
               </h2>
               <p class="cta-copy">
-                I'm always interested in exploring innovative ideas, collaborating on meaningful
-                projects and building technology-driven solutions.
+                Data Analytics intern at NextGen Solution and Dvein Innovation Pvt Ltd,
+                passionate about transforming real-world datasets into insightful dashboards,
+                clean reports, and data-driven business solutions.
               </p>
               <div class="cta-actions">
                 <a href="#contact" class="btn btn-primary btn-sm">
@@ -435,7 +636,7 @@
                       <path d="m3 7 9 6 9-6" />
                     </svg>
                   </span>
-                  <span>hello@bhaalavishvan.design</span>
+                  <span>aakashoctober@gmail.com</span>
                 </li>
                 <li>
                   <span class="contact-icon" aria-hidden="true">
@@ -443,7 +644,7 @@
                       <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z" />
                     </svg>
                   </span>
-                  <span>+91 98765 43210</span>
+                  <span>+91 63748 82974</span>
                 </li>
                 <li>
                   <span class="contact-icon" aria-hidden="true">
@@ -452,7 +653,7 @@
                       <circle cx="12" cy="10" r="2.5" />
                     </svg>
                   </span>
-                  <span>New Delhi, India</span>
+                  <span>Karaikal, Puducherry</span>
                 </li>
               </ul>
             </div>
@@ -464,11 +665,11 @@
               </div>
               <select name="project" aria-label="Your Project">
                 <option value="" selected disabled>Your Project</option>
-                <option value="web-dev">Web Development</option>
-                <option value="ui-ux">UI/UX Design</option>
-                <option value="mobile-app">Mobile App Design</option>
-                <option value="ai-project">AI Project</option>
-                <option value="brand">Brand Strategy</option>
+                <option value="data-analysis">Data Analysis &amp; Cleaning</option>
+                <option value="bi-dashboard">Power BI / Tableau Dashboard</option>
+                <option value="sql-reporting">SQL &amp; Database Reporting</option>
+                <option value="excel-automation">MS Excel &amp; Pivot Reporting</option>
+                <option value="web-app">Python &amp; Web Application</option>
               </select>
               <textarea name="message" rows="4" placeholder="Your Message" required></textarea>
               <button type="submit" class="btn btn-primary btn-full">
@@ -499,19 +700,21 @@
                 </defs>
               </svg>
             </a>
-            <span>Bhaala Vishvanathan</span>
+            <span>Aakash S</span>
           </div>
 
           <nav class="footer-nav" aria-label="Footer Navigation">
             <a href="#home">Home</a>
             <a href="#projects">Projects</a>
+            <a href="#playground">Data Playground</a>
             <a href="#skills">Skills</a>
-            <a href="#about">About Me</a>
+            <a href="#journey">Journey</a>
+            <a href="#github">GitHub</a>
             <a href="#contact">Contact</a>
           </nav>
 
           <div class="footer-social">
-            <a href="https://github.com" target="_blank" rel="noreferrer" aria-label="GitHub">
+            <a href="https://github.com/Aakashoctober" target="_blank" rel="noreferrer" aria-label="GitHub">
               <svg viewBox="0 0 24 24" fill="currentColor">
                 <path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.18-3.37-1.18-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.35 1.09 2.92.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.56 9.56 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.85-2.34 4.7-4.57 4.95.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2Z" />
               </svg>
@@ -530,11 +733,125 @@
           </div>
         </div>
 
-        <p class="footer-copy">&copy; 2026 Bhaala Vishvanathan. All rights reserved.</p>
+        <p class="footer-copy">&copy; 2026 Aakash S. All rights reserved.</p>
       </div>
     </footer>
   </div>
 
-  <script src="script.js"></script>
+  <!-- Full-Screen Chart Modal -->
+  <div id="chart-modal" class="pg-modal" role="dialog" aria-modal="true" aria-labelledby="chart-modal-title" aria-hidden="true">
+    <div class="glass-panel pg-modal-content">
+      <div class="pg-modal-header">
+        <div>
+          <span class="eyebrow">FULL-SCREEN CHART VIEW</span>
+          <h3 id="chart-modal-title">Chart</h3>
+        </div>
+        <button type="button" id="chart-modal-close" class="modal-close-btn" aria-label="Close chart modal">&times;</button>
+      </div>
+      <div class="pg-modal-canvas-wrap">
+        <canvas id="pg-modal-canvas"></canvas>
+      </div>
+      <p id="chart-modal-desc" class="pg-chart-desc"></p>
+    </div>
+  </div>
+
+  <!-- Resume PDF Viewer Modal -->
+  <div id="resume-modal" class="pg-modal" role="dialog" aria-modal="true" aria-labelledby="resume-modal-title" aria-hidden="true">
+    <div class="glass-panel pg-modal-content resume-modal-content">
+      <div class="pg-modal-header">
+        <div>
+          <span class="eyebrow">OFFICIAL CV DOCUMENT</span>
+          <h3 id="resume-modal-title">Aakash S — Resume (AAKASH_S_Profile (2).pdf)</h3>
+        </div>
+        <div class="resume-modal-tools">
+          <a href="AAKASH_S_Profile%20(2).pdf" download="AAKASH_S_Resume.pdf" class="btn btn-primary btn-xs">Download</a>
+          <a href="AAKASH_S_Profile%20(2).pdf" target="_blank" rel="noreferrer" class="btn btn-outline btn-xs">Open Tab</a>
+          <button type="button" id="resume-modal-close" class="modal-close-btn" aria-label="Close resume modal">&times;</button>
+        </div>
+      </div>
+      <div class="resume-frame-wrap">
+        <iframe id="resume-modal-frame" title="Aakash S Resume PDF Viewer"></iframe>
+        <p class="resume-mobile-note">
+          If the embedded PDF does not render on your mobile browser,
+          <a href="AAKASH_S_Profile%20(2).pdf" target="_blank" rel="noreferrer">open the PDF directly</a>
+          or use the Download button above.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Certificate Detail Preview Modal -->
+  <div id="cert-modal" class="pg-modal" role="dialog" aria-modal="true" aria-labelledby="cert-modal-title" aria-hidden="true">
+    <div class="glass-panel pg-modal-content cert-modal-content">
+      <div class="pg-modal-header">
+        <div>
+          <span id="cert-modal-issuer" class="eyebrow">Issuer</span>
+          <h3 id="cert-modal-title">Certificate</h3>
+        </div>
+        <button type="button" id="cert-modal-close" class="modal-close-btn" aria-label="Close certificate preview">&times;</button>
+      </div>
+      <p id="cert-modal-details" class="cert-modal-desc"></p>
+      <div id="cert-modal-skills" class="tech-chips"></div>
+    </div>
+  </div>
+
+  <!-- Feature 02: Floating Aakash AI Assistant -->
+  <div class="ai-widget">
+    <div id="ai-chat-panel" class="glass-panel ai-chat-panel" role="dialog" aria-label="Aakash AI Assistant" aria-hidden="true">
+      <div class="ai-header">
+        <div class="ai-header-info">
+          <span class="ai-avatar" aria-hidden="true">AI</span>
+          <div>
+            <h3>Aakash AI Assistant</h3>
+            <span id="ai-mode-badge" class="ai-mode-badge">Portfolio Assistant</span>
+          </div>
+        </div>
+        <div class="ai-header-actions">
+          <button type="button" id="ai-clear-btn" class="ai-icon-btn" title="Clear conversation" aria-label="Clear conversation">Clear</button>
+          <button type="button" id="ai-close-btn" class="ai-icon-btn" title="Close assistant" aria-label="Close assistant">&times;</button>
+        </div>
+      </div>
+
+      <div id="ai-messages" class="ai-messages" aria-live="polite"></div>
+
+      <div id="ai-suggestions" class="ai-suggestions" aria-label="Suggested questions"></div>
+
+      <form id="ai-chat-form" class="ai-input-row">
+        <input
+          id="ai-chat-input"
+          type="text"
+          placeholder="Ask about Aakash's skills, projects, CV..."
+          autocomplete="off"
+          required
+        />
+        <button type="submit" class="btn btn-primary btn-xs">Send</button>
+      </form>
+    </div>
+
+    <button
+      type="button"
+      id="ai-toggle-btn"
+      class="ai-toggle-btn"
+      aria-label="Open Aakash AI Assistant"
+      aria-expanded="false"
+      aria-controls="ai-chat-panel"
+    >
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <path d="M12 3a8 8 0 0 0-8 8c0 1.8.6 3.4 1.6 4.7L4 21l5.5-1.5A8 8 0 1 0 12 3Z" stroke-linejoin="round" />
+        <path d="M9 10h6M9 14h4" stroke-linecap="round" />
+      </svg>
+      <span>AI Assistant</span>
+    </button>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js" defer></script>
+  <script src="script.js" defer></script>
+  <script src="js/portfolio-data.js" defer></script>
+  <script src="js/playground.js" defer></script>
+  <script src="js/skills-radar.js" defer></script>
+  <script src="js/timeline-resume.js" defer></script>
+  <script src="js/github-live.js" defer></script>
+  <script src="js/terminal.js" defer></script>
+  <script src="js/assistant.js" defer></script>
 </body>
 </html>
