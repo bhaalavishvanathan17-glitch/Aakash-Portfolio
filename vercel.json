@@ -1,6 +1,7 @@
 {
-  "version": 2,
-  "name": "aakash-s-portfolio",
+  "framework": null,
+  "buildCommand": "",
+  "outputDirectory": ".",
   "cleanUrls": true,
   "trailingSlash": false
 }

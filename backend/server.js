@@ -2,7 +2,7 @@ const http = require("http");
 const fs = require("fs");
 const path = require("path");
 
-const ROOT_DIR = __dirname;
+const ROOT_DIR = path.join(__dirname, "..");
 
 function loadEnvFile() {
   const envPath = path.join(ROOT_DIR, ".env");

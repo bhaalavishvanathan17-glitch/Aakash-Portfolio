@@ -20,7 +20,7 @@ A dark-themed, Obsidian Black & Neon-Orange glassmorphism portfolio website for 
    - **Manufacturing / Drill Throw Analysis (Sample Demonstration)**: Explicitly labeled as an illustrative sample demonstration (since raw CSV is not included in `Projects/Drill-Analysis-dashboard-main/`) with Month range date filters (`January`–`December`), Machine ID, and Product Type filters.
 2. **Aakash AI Assistant (`js/assistant.js` + `server.js`)**:
    - Floating bottom-right glassmorphism chatbot with neon-orange trigger, open/close animation, typing indicator, welcome message, 7 suggested question chips, and Clear Conversation button.
-   - Calls `POST /api/chat` on the Node.js backend (`server.js`) for configurable server-side LLM responses (`openai`, `gemini`, `anthropic`, or `custom` OpenAI-compatible endpoint).
+   - Calls `POST /api/chat` on the optional Node.js backend (`backend/server.js`) for configurable server-side LLM responses (`openai`, `gemini`, `anthropic`, or `custom` OpenAI-compatible endpoint).
    - Automatically falls back to a verified local portfolio knowledge base (`PortfolioData.answerQuestion`) when `AI_API_KEY` is unset or when deployed statically without a backend.
 3. **Interactive Developer Terminal (`#terminal`, `js/terminal.js`)**:
    - Monospace neon-green & orange terminal supporting `help`, `about`, `skills`, `projects`, `education`, `certifications`, `internships`, `resume`, `contact`, `github`, `clear`, and `whoami`.
@@ -55,7 +55,8 @@ A dark-themed, Obsidian Black & Neon-Orange glassmorphism portfolio website for 
 ├── index.html                                   # Main portfolio markup, sections & modals
 ├── styles.css                                   # Theme variables, components & responsive breakpoints
 ├── script.js                                    # Ambient canvas, scroll reveals, contact form & mobile nav
-├── server.js                                    # Zero-dependency Node.js static + /api/chat server
+├── backend/
+│   └── server.js                                # Zero-dependency Node.js static + /api/chat server
 ├── package.json                                 # Node project manifest ("npm start")
 ├── .env.example                                 # Environment variable template for AI backend
 ├── .gitignore                                   # Excludes .env and local artifacts
@@ -105,8 +106,8 @@ cp .env.example .env
 ### Option 1: Full-Stack Mode (Node.js + `/api/chat` AI Endpoint)
 
 ```bash
-node server.js
-# or: PORT=8001 node server.js
+node backend/server.js
+# or: PORT=8001 node backend/server.js
 ```
 
 Open `http://localhost:8000` (or the configured `PORT`).

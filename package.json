@@ -2,9 +2,9 @@
   "name": "aakash-s-data-analyst-portfolio",
   "version": "2.0.0",
   "description": "Interactive Data Analyst Portfolio for Aakash S with Data Playground, Skills Radar, Developer Terminal, Live GitHub Integration, Smart Resume Center, Career Timeline, and AI Assistant.",
-  "main": "server.js",
+  "main": "backend/server.js",
   "scripts": {
-    "start": "node server.js"
+    "start": "node backend/server.js"
   },
   "engines": {
     "node": ">=18.0.0"
